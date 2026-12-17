@@ -39,6 +39,12 @@ appsettings-materialize merge \
   --overwrite
 ```
 
+To check a deployment without changing the published files, keep the intended output path and add `--check`. The command still requires `--output`. Use `--verbose` to see the key count and hash.
+
+```sh
+appsettings-materialize merge --directory ./publish --environment Integration --output ./publish/appsettings.json --overwrite --check --verbose
+```
+
 Useful options include:
 
 - `--overwrite` allows an existing output file to be replaced.
